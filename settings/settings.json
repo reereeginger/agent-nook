@@ -1,0 +1,12 @@
+{
+  "model": "opus",
+  "modelSettings": {
+    "claude-sonnet-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "theme": "auto",
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "opus"
+  }
+}
