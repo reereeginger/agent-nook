@@ -1,0 +1,10 @@
+{
+  "name": "jane-street",
+  "description": "Jane Street's socratic-tutor skill: strict Socratic tutoring with a diagnostic, skill map, spaced review and final assessment.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/janestreet/agent_skills",
+  "license": "MIT",
+  "author": {
+    "name": "reereeginger"
+  }
+}

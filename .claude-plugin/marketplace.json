@@ -1,0 +1,18 @@
+{
+  "name": "jane-street-marketplace",
+  "owner": {
+    "name": "reereeginger"
+  },
+  "metadata": {
+    "description": "Unofficial marketplace packaging Jane Street's open-source agent skills as a Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "jane-street",
+      "source": "./plugins/jane-street",
+      "description": "Jane Street's socratic-tutor skill: strict Socratic tutoring with a diagnostic, skill map, spaced review and final assessment.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
