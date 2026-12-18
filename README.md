@@ -9,7 +9,7 @@ without changes under the MIT license (see `plugins/jane-street/LICENSE.md`).
 ## Install
 
 ```
-/plugin marketplace add reereeginger/jane-street-marketplace
+/plugin marketplace add reereeginger/reereeginger-agent-marketplace
 /plugin install jane-street@jane-street-marketplace
 ```
 
